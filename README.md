@@ -27,22 +27,19 @@
 │   ├── dashboard/      Streamlit 앱
 │   ├── scripts/        시드·유틸·후처리
 │   └── supabase/       schema.sql (15 테이블)
-├── submission/         채점 자료 4종
+├── submission/         제출자료 (LLM, 메모리, 툴, 프롬프트)
 │   ├── 1_brain_llm.md
 │   ├── 2_memory.md
 │   ├── 3_tools.md
 │   └── 4_prompts/      11 에이전트 시스템 프롬프트 + CHANGELOG
-├── SHOWCASE.md         5분 발표 워크-스루
-├── WORKFLOW.md         점검 가이드
-├── SETUP.md            셋업 가이드
-└── RECORDING_GUIDE.md  녹화 가이드
+└── SETUP.md            셋업 가이드
 ```
 
 ## 셋업
 
 ```bash
-git clone https://github.com/SunnyWillog/7조-A04.git
-cd 7조-A04
+git clone https://github.com/SunnyWillog/team-7-A04.git
+cd team-7-A04
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
@@ -58,12 +55,12 @@ streamlit run src/dashboard/app.py
 # → http://localhost:8501
 ```
 
-자세한 셋업·점검·시연: `SETUP.md`·`WORKFLOW.md`·`SHOWCASE.md` 참조.
+자세한 셋업: `SETUP.md` 참조.
 
-## 채점 자료
+## 제출자료 (LLM, 메모리, 툴, 프롬프트)
 
 `submission/` 폴더 4종:
-1. **`1_brain_llm.md`** — 사용 LLM 모델 + 에이전트별 매핑
-2. **`2_memory.md`** — 단기·장기 메모리 구조 + RAG·이벤트 시그널 누적
-3. **`3_tools.md`** — Tavily·Hunter·Supabase·Claude Code 등 외부 시스템
-4. **`4_prompts/`** — 11 에이전트 시스템 프롬프트 + 변경 이력 (CHANGELOG.md)
+1. **`1_brain_llm.md` (LLM)** — 사용 LLM 모델 + 에이전트별 매핑
+2. **`2_memory.md` (메모리)** — 단기·장기 메모리 구조 + RAG·이벤트 시그널 누적
+3. **`3_tools.md` (툴)** — Tavily·Hunter·Supabase·Claude Code 등 외부 시스템
+4. **`4_prompts/` (프롬프트)** — 11 에이전트 시스템 프롬프트 + 변경 이력 (CHANGELOG.md)
