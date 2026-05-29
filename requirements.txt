@@ -1,0 +1,28 @@
+# Python 패키지 (Phase 1 인프라)
+# pip install -r requirements.txt
+
+# Supabase
+supabase==2.7.4
+
+# Anthropic Claude
+anthropic==0.39.0
+
+# Streamlit 대시보드
+streamlit==1.40.0
+plotly==5.24.1  # 차트
+pandas==2.2.3
+
+# Slack 봇
+slack-bolt==1.21.2
+slack-sdk==3.33.4
+
+# 외부 API
+requests==2.32.3
+tavily-python==0.5.0
+
+# 메일
+python-dotenv==1.0.1
+
+# 유틸
+python-dateutil==2.9.0.post0
+pydantic==2.10.3

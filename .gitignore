@@ -1,0 +1,42 @@
+# 환경 변수·민감 정보
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# 임시·로그
+*.log
+*.tmp
+.DS_Store
+
+# n8n 로컬 데이터
+n8n_data/
+
+# Supabase 로컬
+.supabase/
+supabase/.temp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 제출용 git 저장소에서 제외 — 내부 계획·다른 과제 분석
+HACKATHON-PLAN.md
+analysis/
+
+# 영상 (구글드라이브에 업로드 — git 저장소엔 불필요)
+*.mp4
+*.mov
